@@ -1,2 +1,2 @@
-# Primeaxis-hr
- Official Website - PrimeAxis HR Solutions
+# PrimeCore-hr
+ Official Website - PrimeCore HR Solutions
